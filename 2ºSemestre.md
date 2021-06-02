@@ -8,7 +8,7 @@ _[Projeto Com UML e código de exemplo para implementação](https://github.com/
 
 * ## Web Mobile
 
-_Em algoritmos e programação 1 o foco foi aprender a programar um site com design responsivo, utilizando javascript._
+_Em Web Mobile o foco foi aprender a programar um site com design responsivo, utilizando javascript._
 
 _[Blog](https://github.com/Helped64/Trabalhos-da-Faculdade/tree/main/Projetos/2%C2%BASemestre/WEBMOBILE/Projeto%20De%20Blog)_
 
