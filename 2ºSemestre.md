@@ -4,7 +4,7 @@
 
 _Na matéria de desenvolvimento de Sistemas 1 o Foco foi aprender a fazer os diagramas em UML e desenvolver uma documentação para um projeto._
 
-_[Desenvolvimento do Site](https://github.com/Helped64/Trabalhos-da-Faculdade/tree/main/Projetos/2%C2%BASemestre/Desenvolvimento)_
+_[Projeto Com UML e código de exemplo para implementação](https://github.com/Helped64/Trabalhos-da-Faculdade/tree/main/Projetos/2%C2%BASemestre/Desenvolvimento)_
 
 * ## Web Mobile
 
