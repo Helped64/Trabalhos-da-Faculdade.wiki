@@ -11,3 +11,5 @@
 ## Projetos 5º Semestre(links para repositórios)
 
 * ### [Projeto de Objetos Inteligentes e Conectados](https://github.com/Helped64/Controle-Remoto-Wireless)
+
+* ### [Projeto de Praticas e Porffis](https://github.com/NathanNNB/Masterchef)
