@@ -1,9 +1,13 @@
 # Navegue Pelas Paginas desta Wiki através da sidebar a direita
 
-## Artigo em Pdf
+## Projetos do 1º ao 4º Semestre
 
-* ### [Projetos do 1º ao 4º Semestre](https://github.com/Helped64/Controle-Remoto-Wireless/blob/91844c7c3283846ac9cd22104501a8bc06ee47c3/Controle%20Remoto/Projeto%20Final.pdf)
+* ### [1º Semestre](https://github.com/Helped64/Trabalhos-da-Faculdade/wiki/1%C2%BA-Semestre)
 
-## Link do Vídeo
+* ### [2º Semestre](https://github.com/Helped64/Trabalhos-da-Faculdade/wiki/2%C2%BASemestre)
 
-* ### [Projetos 5º Semestre(links para repositórios)](https://www.youtube.com/watch?v=MqX5DWFpul0)
+* ### [4º Semestre](https://github.com/Helped64/Trabalhos-da-Faculdade/wiki/4%C2%BA-Semestre)
+
+## Projetos 5º Semestre(links para repositórios
+
+* ### [Projeto de Objetos Inteligentes e Conectados)](https://github.com/Helped64/Controle-Remoto-Wireless)
