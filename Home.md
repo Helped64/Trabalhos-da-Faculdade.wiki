@@ -8,6 +8,6 @@
 
 * ### [4º Semestre](https://github.com/Helped64/Trabalhos-da-Faculdade/wiki/4%C2%BA-Semestre)
 
-## Projetos 5º Semestre(links para repositórios
+## Projetos 5º Semestre(links para repositórios)
 
-* ### [Projeto de Objetos Inteligentes e Conectados)](https://github.com/Helped64/Controle-Remoto-Wireless)
+* ### [Projeto de Objetos Inteligentes e Conectados](https://github.com/Helped64/Controle-Remoto-Wireless)
