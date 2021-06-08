@@ -12,4 +12,4 @@
 
 * ### [Projeto de Objetos Inteligentes e Conectados](https://github.com/Helped64/Controle-Remoto-Wireless)
 
-* ### [Projeto de Praticas e Porffis](https://github.com/NathanNNB/Masterchef)
+* ### [Projeto de Praticas](https://github.com/NathanNNB/Masterchef)
